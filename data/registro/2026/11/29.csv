@@ -942,3 +942,7 @@ ejecutado,fuente,estado,filas,fichero,huella,detalle
 2026-11-29T23:10:45+01:00,renfe,ok,52,data/renfe/2026/11/29/231045.csv,737c7bbe78db2c2ce0427bfc75dddbcf1051c23dc466bbf5497c0e3a64fa760e,
 2026-11-29T23:10:46+01:00,retrasos_ld,ok,102,data/retrasos_ld/2026/11/29/231046.csv,9a59be25489253b3eca49c5cd765b5c4e6118c5f45ffb8cfbc225bf881cb3f92,
 2026-11-29T23:10:47+01:00,avisos,ok,0,data/avisos/2026/11/29.csv,8dab191e6293bb84b3231a8d090adcea0e3c5b60ac9461c7a0f5e1525a64dcd7,
+2026-11-29T23:15:50+01:00,renfe,ok,44,data/renfe/2026/11/29/231550.csv,09df86c101d6103f583253e3c8574bfa8058b7216bace9ebe5595b646ea4f007,
+2026-11-29T23:15:51+01:00,retrasos_ld,ok,90,data/retrasos_ld/2026/11/29/231550.csv,496c5b357c69e00d3405fe6704e8d5b95d6bc7ee8d1ad399793728d9a4927b02,
+2026-11-29T23:15:52+01:00,avisos,ok,0,data/avisos/2026/11/29.csv,8dab191e6293bb84b3231a8d090adcea0e3c5b60ac9461c7a0f5e1525a64dcd7,
+2026-11-29T23:16:07+01:00,meteo,error,,,,HTTPError: HTTP Error 429: Too Many Requests
