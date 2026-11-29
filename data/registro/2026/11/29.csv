@@ -76,3 +76,6 @@ ejecutado,fuente,estado,filas,fichero,huella,detalle
 2026-11-29T01:45:49+01:00,retrasos_ld,ok,15,data/retrasos_ld/2026/11/29/014548.csv,606beb21a58e1b1b8e5dcc61d5fc4471e96529d5ba5df2906aae84d0d61e0826,
 2026-11-29T01:45:50+01:00,avisos,ok,0,data/avisos/2026/11/29.csv,5e119012d5e1b08ca2772a3dc01cead1049a901b2c981526e4977429ad147c11,
 2026-11-29T01:47:05+01:00,meteo,error,,,,URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-11-29T01:50:46+01:00,renfe,ok,0,data/renfe/2026/11/29/015046.csv,99fb7d6b11c3dbf715a784de252c90465436270ca1293cd541e0b4b599d81dad,
+2026-11-29T01:50:47+01:00,retrasos_ld,ok,15,data/retrasos_ld/2026/11/29/015047.csv,b6720352c7079e7b8a438052fcf248fb753b3498f2a58e653879b10cc0bf59ac,
+2026-11-29T01:50:48+01:00,avisos,ok,0,data/avisos/2026/11/29.csv,5e119012d5e1b08ca2772a3dc01cead1049a901b2c981526e4977429ad147c11,
