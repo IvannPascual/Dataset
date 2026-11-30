@@ -203,3 +203,5 @@ Próximo tren con origen Colmenar Viejo y destino Parla, tiene prevista su salid
 2026-11-30T17:15:51+01:00,INFO_529717,2026-11-30T17:06:00+01:00,,,"Ascensor de la estación de Sol, con acceso a mezanina vía 2, sentido Parla - Aranjuez, se encuentra fuera de servicio"
 2026-11-30T17:45:49+01:00,AUTOBUS_4033L84061C2,2026-11-30T18:42:00+01:00,,,Se prestará servicio de autobús para este recorrido.
 2026-11-30T17:50:56+01:00,AVISO_529743,2026-11-30T17:48:00+01:00,,41T0001C1 41T0002C1,"Línea C1. Tren con salida prevista a las 17:10h de la estación de Callosa de Segura con destino Alacant Terminal, circula por Crevillente con 15 minutos de retraso. Gestión de tráfico ferroviario."
+2026-11-30T18:00:52+01:00,AVISO_529744,2026-11-30T17:55:00+01:00,,41T0001C1 41T0002C1,"Línea C1. Tren con salida prevista a las 15:50h de la estación de Alacant Terminal con destino Murcia del Carmen, circula por Orihuela-Miguel Hernandez con 50 minutos de retraso. Incidencia operativa."
+2026-11-30T18:00:52+01:00,AVISO_529731,2026-11-30T17:58:00+01:00,,,ORDIZIA. 1. trenbideko igogailua zerbitzuz kanpo dago. // ORDIZIA. Ascensor de vía 1 se encuentra fuera de servicio.
