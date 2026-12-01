@@ -619,3 +619,6 @@ ejecutado,fuente,estado,filas,fichero,huella,detalle
 2026-12-01T15:15:48+01:00,retrasos_ld,ok,186,data/retrasos_ld/2026/12/01/151547.csv,815f338aa3649e2187b8b9bfdfe8406e4b6dacc2fb9a3d3576efb8192baf3f74,
 2026-12-01T15:15:49+01:00,avisos,ok,0,data/avisos/2026/12/01.csv,4ddf225b9e661e194af19877f636e3756cecb4413b4dc8574feff8e9d6f7186e,
 2026-12-01T15:16:04+01:00,meteo,error,,,,HTTPError: HTTP Error 503: Service Unavailable
+2026-12-01T15:20:50+01:00,renfe,ok,127,data/renfe/2026/12/01/152049.csv,834bfe828b8473fe07a1a4f8143ba4aeeef1495867845ed7f45c2c73c792bb85,
+2026-12-01T15:20:50+01:00,retrasos_ld,ok,187,data/retrasos_ld/2026/12/01/152050.csv,50bb3dc1bcbbd4af8bf87615f94a95e751b555f464df326884a95a35187d0dad,
+2026-12-01T15:20:51+01:00,avisos,ok,1,data/avisos/2026/12/01.csv,f3d3d62571b3b0a7297f47d9e51130afb86cb9e55d7eaa9a45282cd20e011c2b,
