@@ -565,3 +565,7 @@ ejecutado,fuente,estado,filas,fichero,huella,detalle
 2026-12-01T13:55:47+01:00,renfe,ok,117,data/renfe/2026/12/01/135547.csv,ffd2e4688ea8749f7d67b62390e267addb4e1b9b2a437fcffff42ab8972a643f,
 2026-12-01T13:55:48+01:00,retrasos_ld,ok,174,data/retrasos_ld/2026/12/01/135547.csv,f2f108aecea5c650f219f81e15dd7064adbdc1d03bee0416901a3cd56cf6abbf,
 2026-12-01T13:55:48+01:00,avisos,ok,0,data/avisos/2026/12/01.csv,c6056892e35a0e1dfccb2a1ff53a47c62ecb3e00be49e69de1c2c8e393729561,
+2026-12-01T14:00:50+01:00,renfe,ok,113,data/renfe/2026/12/01/140049.csv,ac660f14336b6f78c6c3d9e2cb020194f42a1678afaa03e6b7e42ca2864147fb,
+2026-12-01T14:00:50+01:00,retrasos_ld,ok,173,data/retrasos_ld/2026/12/01/140050.csv,80f7690c1d0bf2ac0309ade066fc822489a49ca4c604b91123dc4929f93f0bbc,
+2026-12-01T14:00:51+01:00,avisos,ok,0,data/avisos/2026/12/01.csv,c6056892e35a0e1dfccb2a1ff53a47c62ecb3e00be49e69de1c2c8e393729561,
+2026-12-01T14:01:06+01:00,meteo,error,,,,HTTPError: HTTP Error 503: Service Unavailable
