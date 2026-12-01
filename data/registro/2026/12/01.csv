@@ -625,3 +625,7 @@ ejecutado,fuente,estado,filas,fichero,huella,detalle
 2026-12-01T15:25:49+01:00,renfe,ok,127,data/renfe/2026/12/01/152548.csv,eeb355963c6814ffce7f52fa99ffd76b9edd202cf43aec00670be14aafb7287d,
 2026-12-01T15:25:50+01:00,retrasos_ld,ok,185,data/retrasos_ld/2026/12/01/152549.csv,30cb7fac12bab7c96fe11b30219b1cc830ea3d7fd2d168dae54b95d57f123ccc,
 2026-12-01T15:25:50+01:00,avisos,ok,0,data/avisos/2026/12/01.csv,f3d3d62571b3b0a7297f47d9e51130afb86cb9e55d7eaa9a45282cd20e011c2b,
+2026-12-01T15:30:50+01:00,renfe,ok,136,data/renfe/2026/12/01/153049.csv,429711d13f0fcba0a6efab43bcbcfc9aae46bf6a409f4544a0734bcaa8ea301c,
+2026-12-01T15:30:51+01:00,retrasos_ld,ok,197,data/retrasos_ld/2026/12/01/153050.csv,e43e8e49176143e64d5720b123184b44a01669f593bb53b251bc5a0006c8c136,
+2026-12-01T15:30:52+01:00,avisos,ok,1,data/avisos/2026/12/01.csv,5508eec589f824507659cf3d53b2eaa344266356ea2b5ddd26351e604b9e3230,
+2026-12-01T15:32:07+01:00,meteo,error,,,,URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
