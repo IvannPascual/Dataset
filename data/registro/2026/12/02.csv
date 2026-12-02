@@ -806,3 +806,7 @@ ejecutado,fuente,estado,filas,fichero,huella,detalle
 2026-12-02T19:56:33+01:00,renfe,error,,,,RemoteDisconnected: Remote end closed connection without response
 2026-12-02T19:56:34+01:00,retrasos_ld,ok,280,data/retrasos_ld/2026/12/02/195633.csv,f52d8ce15019e47c084fc2bfdaad1857b0b16f6479631599a5e211dcea93dca9,
 2026-12-02T19:56:35+01:00,avisos,ok,1,data/avisos/2026/12/02.csv,8e587521c7d1338683dec78e6b2f811785dfdc66676272ad12a89b36bb374a89,
+2026-12-02T20:00:53+01:00,renfe,ok,169,data/renfe/2026/12/02/200052.csv,49eaa5fa88bab88cc086e1ad68a40723f65519248d90a496ab3de5b5498da048,
+2026-12-02T20:00:54+01:00,retrasos_ld,ok,287,data/retrasos_ld/2026/12/02/200053.csv,384ed23be08364c624ec28bf4e05983d9300880f198af6856d95c9ac3bd09798,
+2026-12-02T20:00:54+01:00,avisos,ok,0,data/avisos/2026/12/02.csv,8e587521c7d1338683dec78e6b2f811785dfdc66676272ad12a89b36bb374a89,
+2026-12-02T20:00:55+01:00,meteo,ok,28,data/meteo/2026/12/02.csv,7d5d7ceb2bcd318deef2553e7a544eee391d40938fca12f4c192cbc85cfd7c86,
