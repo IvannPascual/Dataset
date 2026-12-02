@@ -1,0 +1,5 @@
+ejecutado,fuente,estado,filas,fichero,huella,detalle
+2026-12-03T00:00:50+01:00,renfe,ok,15,data/renfe/2026/12/03/000049.csv,9563ebe5821aafbbaa61b5b1d010730c998a4caf54a6c829bc8b4ca1cdeadd96,
+2026-12-03T00:00:50+01:00,retrasos_ld,ok,33,data/retrasos_ld/2026/12/03/000050.csv,99f3412f864a3494feb1fa18e6b5c9154c4c3f78deb27fe9e9e1e9d476cfb328,
+2026-12-03T00:00:51+01:00,avisos,ok,72,data/avisos/2026/12/03.csv,e6cb15fc60cde68c5b2194fb3fee70e7eb817f1d8d07226b7336776d80930ec0,
+2026-12-03T00:00:51+01:00,meteo,ok,28,data/meteo/2026/12/03.csv,d0d2c718389a1df6c1917f8476d0bf40b4e7764230f5e716b983558d3cdca43d,
