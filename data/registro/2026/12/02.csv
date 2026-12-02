@@ -803,3 +803,6 @@ ejecutado,fuente,estado,filas,fichero,huella,detalle
 2026-12-02T19:50:52+01:00,renfe,ok,172,data/renfe/2026/12/02/195051.csv,2d567129b3ea712f94095f72925d669dfbb0e0a8d4d71faeb4db712fd9d3abdf,
 2026-12-02T19:50:53+01:00,retrasos_ld,ok,288,data/retrasos_ld/2026/12/02/195052.csv,4339ef2fc3337b7ecc9b1cb770be46374288bd99fc3e2b6493162350815437d5,
 2026-12-02T19:50:54+01:00,avisos,ok,0,data/avisos/2026/12/02.csv,0091d21a4776d656a0785e7b2f7bf9b52a7b79ed478988f6c76e91974c563bb4,
+2026-12-02T19:56:33+01:00,renfe,error,,,,RemoteDisconnected: Remote end closed connection without response
+2026-12-02T19:56:34+01:00,retrasos_ld,ok,280,data/retrasos_ld/2026/12/02/195633.csv,f52d8ce15019e47c084fc2bfdaad1857b0b16f6479631599a5e211dcea93dca9,
+2026-12-02T19:56:35+01:00,avisos,ok,1,data/avisos/2026/12/02.csv,8e587521c7d1338683dec78e6b2f811785dfdc66676272ad12a89b36bb374a89,
