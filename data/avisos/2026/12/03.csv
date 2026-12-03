@@ -124,3 +124,9 @@ Incidencia causada por el tren precedente."
 2026-12-03T08:20:48+01:00,AVISO_530266,2026-12-03T08:16:00+01:00,,10T0003C10 10T0004C10 10T0064C10 10T0075C10 10T0076C10,#MadC10 Los trenes se encuentran recuperando sus frecuencias de paso habituales de forma progresiva.
 2026-12-03T08:25:49+01:00,INFO_530268,2026-12-03T08:23:00+01:00,,31T0001C1 31T0002C1 31T0003C1a 31T0004C1a 31T0005T1 31T0006T1 31T0007C1 31T0008C1,"Ascensor vía 2 de la estación de Puerto Real, se encuentra fuera de servicio. Estación inaccesible para personas con movilidad reducida en trayectos con dirección Cádiz. Para más información contacten con el tl. 856 170 290. Disculpen las molestias."
 2026-12-03T08:25:49+01:00,INFO_530267,2026-12-03T08:22:00+01:00,,31T0001C1 31T0002C1 31T0003C1a 31T0004C1a 31T0005T1 31T0006T1 31T0007C1 31T0008C1,"Ascensor vía 1 de la estación de Puerto Real, se encuentra fuera de servicio. Estación inaccesible para personas con movilidad reducida en trayectos con dirección Jerez-Sevilla. Para más información contacten con el tlf. 856 170 290. Disculpen las molestias"
+2026-12-03T08:40:52+01:00,AVISO_530270,2026-12-03T08:37:00+01:00,,30T0001C1 30T0002C1,"Línea C-1 
+Tren con salida a las 07:18h de la estación de LEBRIJA y con destino LORA DEL RIO, efectúa dicha salida con una demora de 16 minutos. 
+Limitaciones de velocidad"
+2026-12-03T08:40:52+01:00,AVISO_530269,2026-12-03T08:35:00+01:00,,30T0003C2 30T0004C2,"Línea C-2 
+Tren con salida a las 08:12h de la estación de SEVILLA SANTA JUSTA y con destino CARTUJA, efectúa dicha salida con una demora de 18 minutos. 
+Sentimos las molestias."
