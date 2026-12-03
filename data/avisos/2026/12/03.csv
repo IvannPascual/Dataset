@@ -79,3 +79,10 @@ https://www.renfe.com/es/es/cercanias/cercanias-valencia/horarios#/buscar"
 2026-12-03T04:35:48+01:00,AUTOBUS_4036J24001C2,2026-12-03T05:35:00+01:00,,,Se prestará servicio de autobús para este recorrido.
 2026-12-03T05:45:50+01:00,AUTOBUS_4036J84003C2,2026-12-03T06:45:00+01:00,,,Se prestará servicio de autobús para este recorrido.
 2026-12-03T05:50:54+01:00,INFO_530223,2026-12-03T05:46:00+01:00,,,"En estos momentos, la estación de Las Margaritas, se encuentra inaccesible."
+2026-12-03T06:25:50+01:00,AVISO_530224,2026-12-03T06:24:00+01:00,,30T0009C5 30T0010C5 30T0029C5 30T0030C5,"Línea C-5 
+Tren con salida a las 05:58h de la estación de SEVILLA SANTA JUSTA y con destino BENACAZÓN, no presta servicio.  
+Viajeros encaminados a la siguiente circulación de la C-5 con paso por SEVILLA SANTA JUSTA a las 6:40 horas. 
+Avería técnica en el tren."
+2026-12-03T06:25:50+01:00,AVISO_530243,2026-12-03T06:23:00+01:00,,30T0001C1 30T0002C1,"Línea C-1 
+Tren con salida a las 05:55h de la estación de LOS ROSALES y con destino UTRERA, efectuará su salida con una demora aproximada de 20 minutos.  
+ Sentimos las molestias."
