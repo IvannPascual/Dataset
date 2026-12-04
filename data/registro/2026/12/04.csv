@@ -381,3 +381,7 @@ ejecutado,fuente,estado,filas,fichero,huella,detalle
 2026-12-04T09:41:37+01:00,renfe,error,,,,URLError: <urlopen error [Errno 104] Connection reset by peer>
 2026-12-04T09:42:24+01:00,retrasos_ld,error,,,,URLError: <urlopen error [Errno 104] Connection reset by peer>
 2026-12-04T09:43:10+01:00,avisos,error,,,,URLError: <urlopen error [Errno 104] Connection reset by peer>
+2026-12-04T09:45:52+01:00,renfe,ok,139,data/renfe/2026/12/04/094551.csv,1e01c0524aaf5af0d690c50cf208cf42e95b92df3a9fed0e32f123ad9ba99863,
+2026-12-04T09:45:53+01:00,retrasos_ld,ok,219,data/retrasos_ld/2026/12/04/094553.csv,e0b1d10b42e5c42341deb1405f56e5245efb838b3325f474fd2225adbda612b0,
+2026-12-04T09:45:55+01:00,avisos,ok,0,data/avisos/2026/12/04.csv,d8d76c1e15026251a4e90524f13456a09dad8887f217a35b51f9cdc4ac76cd3e,
+2026-12-04T09:47:10+01:00,meteo,error,,,,URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
