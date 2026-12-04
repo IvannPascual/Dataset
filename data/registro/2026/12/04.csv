@@ -398,3 +398,6 @@ ejecutado,fuente,estado,filas,fichero,huella,detalle
 2026-12-04T10:00:48+01:00,retrasos_ld,ok,221,data/retrasos_ld/2026/12/04/100047.csv,d65732d44a2e4a6d0bddd3c7779cb6811edf4cc838d6765668c59d92082a3cea,
 2026-12-04T10:00:49+01:00,avisos,ok,0,data/avisos/2026/12/04.csv,f1194947a607ea9eb8cd2c9582901fedd9341b71a5cb0cb914d9a58f6813768d,
 2026-12-04T10:00:49+01:00,meteo,ok,28,data/meteo/2026/12/04.csv,5511c8273281a048b33a4930ef515413b0ab9b3ec1171f9b13dc67b9fea0ae43,
+2026-12-04T10:06:38+01:00,renfe,error,,,,URLError: <urlopen error [Errno 104] Connection reset by peer>
+2026-12-04T10:06:39+01:00,retrasos_ld,ok,222,data/retrasos_ld/2026/12/04/100638.csv,89a9988272c58e43c18a4799d882e8759d109bc52898bbf87f353792aaa9d56d,
+2026-12-04T10:06:40+01:00,avisos,ok,0,data/avisos/2026/12/04.csv,f1194947a607ea9eb8cd2c9582901fedd9341b71a5cb0cb914d9a58f6813768d,
