@@ -113,3 +113,10 @@ Avería técnica en el tren."
 2026-12-05T09:55:49+01:00,AVISO_530588,2026-12-05T09:51:00+01:00,,60T0003C2 60T0004C2,#BilboAldiriakC2 Azpiegituran izandako arazo baten ondorioz. Bilbo - Abandotik Muskizra doan 10:03eko trena gaur ez du zerbitzurik prestatuko. Bidaiariak 10:21eko trenean joango dira. // #BilbaoC2 Debido a un problema en la infraestructura. El tren con origen Bilbao - Abando y destino Muskiz de las 10:03h hoy no presta servicio. Los viajeros serán encaminados al siguiente tren de las 10:21h.
 2026-12-05T10:00:47+01:00,AVISO_530603,2026-12-05T09:58:00+01:00,,60T0003C2 60T0004C2,#BilboAldiriakC2 Azpiegituran izandako arazo baten ondorioz. Bilbo - Abandotik Muskizera doan 10:03ko trenak gaur bere ibilbidea Galindoko geltokian hasiko du. // #BilbaoC2 Debido a un problema en la infraestructura. El tren con salida a las 10:03h con origen Bilbao - Abando y destino Muskiz iniciará hoy su recorrido en la estación de Galindo.
 2026-12-05T10:00:47+01:00,AVISO_530589,2026-12-05T09:57:00+01:00,,60T0003C2 60T0004C2,#BilboAldiriakC2 Azpiegituran izandako arazo baten ondorioz. Muskiztik Bilbo - Abandora doan 09:55ko trenak gaur bere ibilbidea Galindoko geltokian amaituko du. // #BilbaoC2 Debido a un problema en la infraestructura. El tren con salida a las 09:55h con origen Muskiz y destino Bilbao - Abando finalizará hoy su recorrido en la estación de Galindo.
+2026-12-05T10:10:48+01:00,AVISO_530590,2026-12-05T10:09:00+01:00,,30T0007C4,"Línea C-4
+Tren circular con salida a las 10:00h de la estación de SEVILLA SANTA JUSTA, efectuará dicha salida con con unos minutos de demora.
+Incidencia causada por el tren precedente"
+2026-12-05T10:10:48+01:00,AVISO_530604,2026-12-05T10:06:00+01:00,,30T0007C4,"Línea C-4
+
+Tren circular con salida a las 09:30h de la estación de SEVILLA SANTA JUSTA, circula con una demora de 17 minutos a su paso por la estación de VIRGEN DEL ROCIO.
+Limitaciones de velocidad."
