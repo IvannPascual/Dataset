@@ -207,3 +207,7 @@ Tren con salida a las 19:20h de la estación de AEROPUERTO DE JEREZ y con destin
 
 Incidencia causada por el tren precedente."
 2026-12-05T20:10:47+01:00,INFO_530675,2026-12-05T20:04:00+01:00,,,"Ascensor de la estación Nuevos Ministerios, con acceso a vestíbulo norte a la calle Raimundo. Se encuentra fuera de servicio."
+2026-12-05T20:20:46+01:00,INFO_530712,2026-12-05T20:18:00+01:00,,,"Ascensor de la estación Zarzaquemada, con acceso a vía 1, sentido Móstoles-El Soto. Se encuentra fuera de servicio."
+2026-12-05T20:20:46+01:00,INFO_530711,2026-12-05T20:17:00+01:00,,,"Ascensor de la estación Zarzaquemada, con acceso a vía 2, sentido Humanes. Se encuentra fuera de servicio."
+2026-12-05T20:20:46+01:00,AVISO_530677,2026-12-05T20:17:00+01:00,,31T0001C1 31T0002C1 31T0007C1 31T0008C1,"Hoy el tren con salida a las 20:50h, de la estación de JEREZ DE LA FRONTERA y con destino CÁDIZ, circula con el doble de plazas para acoger una mayor afluencia de viajeros y para tu mayor comodidad."
+2026-12-05T20:20:46+01:00,AVISO_530676,2026-12-05T20:16:00+01:00,,31T0001C1 31T0002C1 31T0007C1 31T0008C1,"Hoy el tren con salida a las 20:43h, de la estación de CÁDIZ y con destino JEREZ DE LA FRONTERA, circula con el doble de plazas para acoger una mayor afluencia de viajeros y para tu mayor comodidad."
