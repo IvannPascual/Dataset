@@ -93,3 +93,5 @@ acceso por Renfe no habilitado para PMR
 LINEA C-5"
 2026-12-07T08:30:49+01:00,AVISO_531097,2026-12-07T08:29:00+01:00,,40T0005C2 40T0006C2 40T0029C2 40T0030C2 40T0049C2 40T0050C2 40T0051C2 40T0052C2,"Línea C2. Tren con salida prevista a las 8:15h de la estación de Xàtiva con destino València Nord, efectúa su salida con 17 minutos de retraso."
 2026-12-07T08:30:49+01:00,AVISO_531096,2026-12-07T08:25:00+01:00,,40T0005C2 40T0006C2 40T0029C2 40T0030C2 40T0049C2 40T0050C2 40T0051C2 40T0052C2,"Línea C2. Tren con salida prevista a las 8:00h de la estación de València Nord con destino l'Alcúdia, efectúa su salida con 22 minutos de retraso."
+2026-12-07T08:45:49+01:00,AVISO_531098,2026-12-07T08:39:00+01:00,,10T0013C4a 10T0014C4a,"#MadC4a Debido a un reajuste del servicio, Próximo tren con origen Alcobendas-San Sebastián de los Reyes y destino Parla, tiene prevista su salida a las 09:12h, aproximadamente."
+2026-12-07T08:45:49+01:00,INFO_531149,2026-12-06T11:25:00+01:00,,,ASCENSOR 2 de Cuatro Vientos de la vía 2 sentido Móstoles El Soto se encuentra fuera de servicio. LINEA C-5
