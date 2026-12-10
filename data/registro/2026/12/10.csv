@@ -86,3 +86,6 @@ ejecutado,fuente,estado,filas,fichero,huella,detalle
 2026-12-10T02:05:47+01:00,renfe,ok,1,data/renfe/2026/12/10/020547.csv,1b9d47c097fe74761b70b92cd6b4cd7c9bbd36c16f3bbf7bb54c75731115d62f,
 2026-12-10T02:05:48+01:00,retrasos_ld,ok,11,data/retrasos_ld/2026/12/10/020547.csv,06fc79fdae64e1fb121fda6ec929192e7b8d3c912abbf13b01fb4df49cc3ed13,
 2026-12-10T02:05:48+01:00,avisos,ok,0,data/avisos/2026/12/10.csv,c40a2bec86b3cebcbd8ffceb30c408b14c1d0fd4cef5b5febd5783dacfe8f93c,
+2026-12-10T02:10:47+01:00,renfe,ok,1,data/renfe/2026/12/10/021046.csv,4859cd0a8dc2dcf656e8b0fb4356fc00d74ef5f3a1100c01b7af57bc16707626,
+2026-12-10T02:10:47+01:00,retrasos_ld,ok,11,data/retrasos_ld/2026/12/10/021047.csv,905e06b80727a6641fa2b522b58e2763347b4e3d895a02de13b757f5cdedc232,
+2026-12-10T02:10:48+01:00,avisos,ok,0,data/avisos/2026/12/10.csv,c40a2bec86b3cebcbd8ffceb30c408b14c1d0fd4cef5b5febd5783dacfe8f93c,
