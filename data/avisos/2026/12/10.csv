@@ -187,3 +187,8 @@ Incidencia causada por el tren precedente."
 2026-12-10T18:50:51+01:00,AVISO_531827,2026-12-10T16:26:00+01:00,,51T0019R4 51T0020R4 51T0031R4 51T0032R4 51T0041R4 51T0042R4 51T0185R4 51T0186R4 51T0214R4,"A causa de una incidencia en la infraestructura en la estación de Castellbell i el Vilar, los trenes pueden permanecer detenidos más tiempo de lo habitual al aproximarse al punto afectado y aumentar su tiempo de recorrido, con demoras que pueden superar los 30 minutos."
 2026-12-10T18:55:48+01:00,AVISO_531827,2026-12-10T16:26:00+01:00,,51T0019R4 51T0020R4 51T0031R4 51T0032R4 51T0041R4 51T0042R4 51T0185R4 51T0186R4 51T0214R4,"A causa de una incidencia en la infraestructura ya resuelta en la estación de Castellbell i el Vilar, los trenes pueden permanecer detenidos más tiempo de lo habitual al aproximarse al punto afectado y aumentar su tiempo de recorrido, con demoras que pueden superar los 30 minutos."
 2026-12-10T19:05:57+01:00,INFO_531832,2026-12-10T18:55:00+01:00,,,ASCENSOR Nº 2: Vestíbulo a la calle (Calle Roncal). Fuera de servicio.
+2026-12-10T19:20:50+01:00,AVISO_531862,2026-12-10T19:18:00+01:00,,30T0005C3 30T0006C3 30T0034C3 30T0035C3 30T0036C3 30T0039C3,"Línea C-3 
+Tren con salida a las 18:12 h de la estación de CAZALLA-CONSTANTINA y con destino SEVILLA SANTA JUSTA circula con una demora de 22 minutos a su paso por la estación de PEDROSO. 
+
+Sentimos las molestias."
+2026-12-10T19:20:50+01:00,AVISO_531860,2026-12-10T18:42:00+01:00,,51T0001R1 51T0002R1,"A causa de una incidencia técnica ya resulta de un tren entre El Clot y Sant Adrià de Besòs, los trenes pueden permanecer detenidos más tiempo del habitual al aproximarse al punto afectado y aumentar su tiempo de recorrido, con demoras que pueden superar los 20 minutos."
