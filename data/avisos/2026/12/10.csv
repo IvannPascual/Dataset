@@ -150,3 +150,9 @@ Tren con salida a las 10:43h de la estación de EL CHORRO y con destino MÁLAGA 
 2026-12-10T14:30:50+01:00,AVISO_531843,2026-12-10T14:27:00+01:00,,41T0001C1 41T0002C1,"Línea C1. Tren con salida prevista a las 13:20h de la estación de Alacant Terminal con destino Callosa Segura, circula por Crevillente con 20 minutos de retraso. Gestión tráfico ferroviario."
 2026-12-10T14:50:49+01:00,AVISO_531844,2026-12-10T14:45:00+01:00,,41T0001C1 41T0002C1,"Línea C1. Tren con salida prevista a las 14:10h de la estación de Alacant Terminal con destino Murcia del Carmen, circula por San Gabriel con 20 minutos de retraso. Incidencia operativa."
 2026-12-10T15:15:48+01:00,INFO_531845,2026-12-10T15:14:00+01:00,,,Ascensor vía 2 de la estación de Valdelagrana se encuentra fuera de servicio. Estación inaccesible para personas con movilidad reducida. Disculpen las molestias.
+2026-12-10T15:25:50+01:00,AVISO_531846,2026-12-10T15:23:00+01:00,,31T0001C1 31T0002C1 31T0007C1 31T0008C1,"Línea C-1
+
+Tren con salida a las 15:30h de la estación de JEREZ DE LA FRONTERA y con destino CÁDIZ, efectuará su salida con unos minutos de demora. 
+
+Incidencia causada por el tren precedente."
+2026-12-10T15:25:50+01:00,AVISO_531847,2026-12-10T15:24:00+01:00,,41T0001C1 41T0002C1,"Línea C1. Tren con salida prevista a las 14:10h de la estación de Murcia del Carmen con destino Alacant Terminal, circula por Crevillente con 22 minutos de retraso. Gestión de tráfico ferroviario."
