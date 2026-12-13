@@ -152,3 +152,7 @@ ejecutado,fuente,estado,filas,fichero,huella,detalle
 2026-12-13T03:42:02+01:00,renfe,error,,,,URLError: <urlopen error timed out>
 2026-12-13T03:43:17+01:00,retrasos_ld,error,,,,URLError: <urlopen error timed out>
 2026-12-13T03:44:33+01:00,avisos,error,,,,URLError: <urlopen error timed out>
+2026-12-13T03:45:55+01:00,renfe,ok,0,data/renfe/2026/12/13/034555.csv,99fb7d6b11c3dbf715a784de252c90465436270ca1293cd541e0b4b599d81dad,
+2026-12-13T03:45:56+01:00,retrasos_ld,ok,14,data/retrasos_ld/2026/12/13/034555.csv,da4f22bb8c707058fe4abede22e0241b6f5ca85e078cbf92d2b6233e4c353cbe,
+2026-12-13T03:45:57+01:00,avisos,ok,0,data/avisos/2026/12/13.csv,766f5153487b84689a32de39e463ee04f853d1d1dd6ede3ac4b8efb0003c61c5,
+2026-12-13T03:45:57+01:00,meteo,ok,28,data/meteo/2026/12/13.csv,29c9d7bd410d407301fc428b7db242fb2e74af62be406f3ed8cf83f3830398e2,
