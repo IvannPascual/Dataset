@@ -80,3 +80,5 @@ LINEAS C8 Y C10
 INNACESIBLE LA ESTACION"
 2026-12-18T07:26:08+01:00,AVISO_533123,2026-12-18T07:17:00+01:00,,,"ASCENSOR 3 fuera de servicio con acceso desde el vestíbulo a vía 2 sentido Atocha-Parla
 LINEA C4"
+2026-12-18T07:30:55+01:00,AVISO_533125,2026-12-18T07:27:00+01:00,,10T0011C4 10T0012C4 10T0013C4a 10T0014C4a 10T0015C4b 10T0016C4b,"#MadC4 Por una avería en la infraestructura entre las estaciones de Fuencarral y Cantoblanco. Los trenes, en ambos sentidos, están sufriendo detenciones, demoras y pueden verse modificados sus recorridos habituales."
+2026-12-18T07:30:55+01:00,AVISO_533087,2026-12-18T07:28:00+01:00,,40T0013C6 40T0014C6 40T0015C6 40T0016C6 40T0021C6 40T0022C6,"Línea C6. Tren con salida prevista a las 07:20h de la estación de Castelló con destino València Nord, hoy no circula."
