@@ -71,3 +71,10 @@ Sentido València-Loriguilla, primera parada en Av. Joan Fuster 5 y segunda para
 2026-12-18T04:35:54+01:00,AUTOBUS_4051V24001C2,2026-12-18T05:35:00+01:00,,,Se prestará servicio de autobús para este recorrido.
 2026-12-18T05:46:07+01:00,AUTOBUS_4051V84003C2,2026-12-18T06:45:00+01:00,,,Se prestará servicio de autobús para este recorrido.
 2026-12-18T06:45:48+01:00,AVISO_533104,2026-12-18T06:41:00+01:00,,40T0013C6 40T0014C6 40T0015C6 40T0016C6 40T0021C6 40T0022C6,"Línea C6. Tren con salida prevista a las 05:40h de la estación de Castelló con destino València Nord, circula por Sagunto con 15 minutos de retraso."
+2026-12-18T07:01:03+01:00,AVISO_533105,2026-12-18T06:59:00+01:00,,,"ASC 3 con acceso a vestíbulo superior a vías 4 y 5 sentido P. Pío/ Alcalá-Guadalajara
+LINEAS C8 Y C10"
+2026-12-18T07:01:03+01:00,AVISO_533086,2026-12-18T06:57:00+01:00,,,"ASC 2 con acceso de vestíbulo superior a vías 2 y 3 sentido Escorial-Cercedilla
+LINEAS C8 Y C10"
+2026-12-18T07:01:03+01:00,AVISO_533085,2026-12-18T06:55:00+01:00,,,"ASC 1 con acceso a vestibulo inferior a superior fuera de servicio por obras. 
+LINEAS C8 Y C10
+INNACESIBLE LA ESTACION"
