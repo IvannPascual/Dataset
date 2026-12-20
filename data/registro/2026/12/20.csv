@@ -182,3 +182,6 @@ ejecutado,fuente,estado,filas,fichero,huella,detalle
 2026-12-20T04:15:58+01:00,retrasos_ld,ok,13,data/retrasos_ld/2026/12/20/041557.csv,dab96456bc87211fd0844ed7c32d7a75732b90b7a9e78702fe0624a2ece7b116,
 2026-12-20T04:15:59+01:00,avisos,ok,0,data/avisos/2026/12/20.csv,02d1af6f9d4c3b4c1d1ad531f1702f7d49e24ead0ef82e6a5c253fd75cb1e059,
 2026-12-20T04:15:59+01:00,meteo,ok,28,data/meteo/2026/12/20.csv,28aedaec527a5b4d7765225c9a87a7582ea416fd08897dfa794e750eeca82ce4,
+2026-12-20T04:22:11+01:00,renfe,error,,,,URLError: <urlopen error timed out>
+2026-12-20T04:23:27+01:00,retrasos_ld,error,,,,URLError: <urlopen error timed out>
+2026-12-20T04:24:42+01:00,avisos,error,,,,URLError: <urlopen error timed out>
