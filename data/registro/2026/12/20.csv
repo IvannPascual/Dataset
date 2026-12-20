@@ -852,3 +852,6 @@ ejecutado,fuente,estado,filas,fichero,huella,detalle
 2026-12-20T21:01:05+01:00,retrasos_ld,ok,246,data/retrasos_ld/2026/12/20/210105.csv,502123cb2ff62a71cfd4f18f25e1950faba8566e473e8640b0a8c8dcc4faf9fd,
 2026-12-20T21:01:06+01:00,avisos,ok,0,data/avisos/2026/12/20.csv,c4401d4d580e77b3508ff4755cb0ca2079f9d82a2fd67cc549164b43b09eb475,
 2026-12-20T21:01:21+01:00,meteo,error,,,,HTTPError: HTTP Error 429: Too Many Requests
+2026-12-20T21:06:03+01:00,renfe,ok,161,data/renfe/2026/12/20/210602.csv,12e7aaa190bd4bdd8b5462a5547a49a50bdcf0ac4e865e1d59ddefa330f35eb3,
+2026-12-20T21:06:04+01:00,retrasos_ld,ok,249,data/retrasos_ld/2026/12/20/210603.csv,210b54484024ae1e0d684706e617b4c3b56c20cd1daa45098bcd001f1a19f84b,
+2026-12-20T21:06:05+01:00,avisos,ok,0,data/avisos/2026/12/20.csv,c4401d4d580e77b3508ff4755cb0ca2079f9d82a2fd67cc549164b43b09eb475,
