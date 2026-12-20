@@ -172,3 +172,6 @@ ejecutado,fuente,estado,filas,fichero,huella,detalle
 2026-12-20T04:00:54+01:00,estaciones,ok,1010,,,
 2026-12-20T04:00:54+01:00,festivos,ok,71,,,
 2026-12-20T04:00:56+01:00,horarios,ok,5610,data/horarios/2026-12-20.zip,1ded9b7bad34b6138d612df951beacc3694fbf23b0f3ce96629e960549a2cfe3,
+2026-12-20T04:05:52+01:00,renfe,ok,2,data/renfe/2026/12/20/040551.csv,f4f7ffc42d9e34ae38a9a603f42bd7ffee5a6c87204d59e1dd3e5450f8994333,
+2026-12-20T04:05:53+01:00,retrasos_ld,ok,13,data/retrasos_ld/2026/12/20/040552.csv,1457ef4da8c346060dee6940f17a878f59b52a659a0ef36ac50fe354e446c942,
+2026-12-20T04:05:54+01:00,avisos,ok,0,data/avisos/2026/12/20.csv,02d1af6f9d4c3b4c1d1ad531f1702f7d49e24ead0ef82e6a5c253fd75cb1e059,
