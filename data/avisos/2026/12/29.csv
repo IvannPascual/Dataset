@@ -159,3 +159,7 @@ Además, 20 minutos antes del cierre de la estación, no se permitirá el acceso
 2026-12-29T13:15:54+01:00,AVISO_535456,2026-12-29T13:12:00+01:00,,41T0001C1 41T0002C1,"Línea C1. Tren con salida prevista a las 12:30h de la estación de Alacant Terminal con destino Murcia del Carmen, hace su salida con 36 minutos de retraso. Incidencia operativa"
 2026-12-29T13:20:55+01:00,AVISO_535457,2026-12-29T13:19:00+01:00,,61T0001C1 61T0002C1 61T0005C1 61T0006C1,Zirkulazio arrazoiak direla eta. Zumarragako geltokitik 15:06an irtengo den trenak ez du zerbitzurik prestatuko.  // Debido a causas de la circulación.  El tren con origen en la estación de Zumarraga y salida a las 15:06h no presta servicio.
 2026-12-29T13:20:55+01:00,AVISO_535509,2026-12-29T13:17:00+01:00,,61T0001C1 61T0002C1 61T0005C1 61T0006C1,Zirkulazio arrazoiak direla eta. Irungo geltokitik 13:14an irtengo den trenak ez du zerbitzurik prestatuko.  // Debido a causas de la circulación. El tren con origen en la estación de Irun y salida a las 13:14h no presta servicio.
+2026-12-29T13:50:55+01:00,AVISO_535458,2026-12-29T13:49:00+01:00,,32T0001C1 32T0002C1,"Línea C-1    
+Tren con salida a las 13:10h con destino FUENGIROLA, no presta servicio entre las estaciones de BENALMADENA y  FUENGIROLA.     
+Los viajeros serán encaminados al siguiente tren con salida de MALAGA CENTRO ALAMEDA a las 13:30h.    
+Sentimos las molestias."
