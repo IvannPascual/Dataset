@@ -242,3 +242,7 @@ ejecutado,fuente,estado,filas,fichero,huella,detalle
 2026-12-30T05:55:55+01:00,renfe,ok,21,data/renfe/2026/12/30/055554.csv,44452bea77e499fd9227db751d26f908d6e60a0a0bf9a85f19d73d432f0e235e,
 2026-12-30T05:55:56+01:00,retrasos_ld,ok,33,data/retrasos_ld/2026/12/30/055555.csv,881ab035d8c4406c9756eb76487fca7896a95bf7a146e7749fbb7523636455ce,
 2026-12-30T05:55:56+01:00,avisos,ok,0,data/avisos/2026/12/30.csv,04c960bc5dcf53b3e6e0389e0207e7ca6b3462dbd85a3df8d1bc1c24fa4c9238,
+2026-12-30T06:01:09+01:00,renfe,ok,27,data/renfe/2026/12/30/060108.csv,ddb3d02a5cbe118cc8f29c0d62fb6ce299d34c1967e8945a6c60f3d51dbafdad,
+2026-12-30T06:01:10+01:00,retrasos_ld,ok,38,data/retrasos_ld/2026/12/30/060109.csv,598ebf73ac8ae633b8fec6f600aa391f1ecc3ff553f1f6604abc6c97bcb36a8f,
+2026-12-30T06:01:10+01:00,avisos,ok,0,data/avisos/2026/12/30.csv,04c960bc5dcf53b3e6e0389e0207e7ca6b3462dbd85a3df8d1bc1c24fa4c9238,
+2026-12-30T06:01:26+01:00,meteo,error,,,,HTTPError: HTTP Error 429: Too Many Requests
