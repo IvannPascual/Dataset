@@ -84,3 +84,7 @@ Gracias."
 2026-12-30T05:45:54+01:00,AUTOBUS_4063X84003C2,2026-12-30T06:45:00+01:00,,,Se prestará servicio de autobús para este recorrido.
 2026-12-30T06:15:58+01:00,AVISO_535623,2026-12-30T06:11:00+01:00,,51T0019R4 51T0020R4 51T0031R4 51T0032R4 51T0041R4 51T0042R4 51T0216R4,"Debido a una incidencia en la infraestructura entre las estaciones de El Vendrell y L'Arboç, los trenes pueden aumentar su tiempo de recorrido a medida que se acercan al tramo afectado."
 2026-12-30T06:15:58+01:00,AVISO_535624,2026-12-30T06:13:00+01:00,,60T0001C1 60T0002C1 60T0003C2 60T0004C2,"Azpiegituran jasandako kable-lapurreta dela eta, trenek 5- 15 minutuko atzerapenarekin ibiltzen ari dira. / Debido al robo de cable en la infraestructura, los trenes sufren demoras de 5-15 minutos."
+2026-12-30T06:40:53+01:00,AVISO_535643,2026-12-30T06:35:00+01:00,,30T0007C4,"Línea C-4 
+Tren circular con salida a las 06:23h de la estación de SEVILLA SANTA JUSTA, efectuará dicha salida con unos minutos de demora. 
+ Incidencia causada por el tren precedente"
+2026-12-30T06:40:53+01:00,AVISO_535624,2026-12-30T06:13:00+01:00,,60T0001C1 60T0002C1 60T0003C2 60T0004C2,"Azpiegituran jasandako kable-lapurreta dela eta, trenek 10-20 minutuko atzerapenarekin ibiltzen ari dira. / Debido al robo de cable en la infraestructura, los trenes sufren demoras de 10-20 minutos."
