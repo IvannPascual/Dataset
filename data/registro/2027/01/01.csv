@@ -1,0 +1,5 @@
+ejecutado,fuente,estado,filas,fichero,huella,detalle
+2027-01-01T00:00:50+01:00,renfe,ok,3,data/renfe/2027/01/01/000049.csv,5a203af165b5b045ae974550eb7799b794a1f7ee69b98cec5fbcca0ec46cda54,
+2027-01-01T00:00:50+01:00,retrasos_ld,ok,11,data/retrasos_ld/2027/01/01/000050.csv,269a338ae532d0d60f68442f3a7b923aa74f2da91d5ed015bb8f75e0c96dc399,
+2027-01-01T00:00:51+01:00,avisos,ok,63,data/avisos/2027/01/01.csv,21b6d6552c10eec1e0409be26324ef7f6f0cd5393a548dcec3147aa68aabea63,
+2027-01-01T00:00:52+01:00,meteo,ok,28,data/meteo/2027/01/01.csv,334bd20db9195e225ce86f7ee4eb18bb9a3f197ff0c5bc6f632ca4f8a3618229,
