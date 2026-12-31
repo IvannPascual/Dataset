@@ -13,3 +13,6 @@ ejecutado,fuente,estado,filas,fichero,huella,detalle
 2027-01-01T00:15:57+01:00,retrasos_ld,ok,10,data/retrasos_ld/2027/01/01/001557.csv,a2afc02b9f8de41002067a3385a920afdd7f4114e2edb2ffa46e28ffd450f7fe,
 2027-01-01T00:15:58+01:00,avisos,ok,0,data/avisos/2027/01/01.csv,21b6d6552c10eec1e0409be26324ef7f6f0cd5393a548dcec3147aa68aabea63,
 2027-01-01T00:15:58+01:00,meteo,ok,28,data/meteo/2027/01/01.csv,cc4646baac989e854cbe84360d5bf87b52eaeaeb04be29e83680e0e5bd4dbaf3,
+2027-01-01T00:20:51+01:00,renfe,ok,2,data/renfe/2027/01/01/002050.csv,be412d7ac2e8069ce3104f2bcd07bf094e567b4212a5cd8fd6042d6bb3c2eb9c,
+2027-01-01T00:20:51+01:00,retrasos_ld,ok,10,data/retrasos_ld/2027/01/01/002051.csv,6c6f68e058b00ce795b3f65ddac1d4e7a679e0190faa9fdcdf66b97616b99afb,
+2027-01-01T00:20:52+01:00,avisos,ok,0,data/avisos/2027/01/01.csv,21b6d6552c10eec1e0409be26324ef7f6f0cd5393a548dcec3147aa68aabea63,
