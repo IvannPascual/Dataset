@@ -717,3 +717,6 @@ ejecutado,fuente,estado,filas,fichero,huella,detalle
 2027-01-01T17:31:03+01:00,retrasos_ld,ok,205,data/retrasos_ld/2027/01/01/173102.csv,a75fc66cfa3cc6a04694a608922648293fd459b9759a3c757783fcf0d642da33,
 2027-01-01T17:31:04+01:00,avisos,ok,0,data/avisos/2027/01/01.csv,015e45a94cf71da1f00a26a8d830eb7026d1dfe860a7dc51c49efcdbb36ecf9e,
 2027-01-01T17:31:19+01:00,meteo,error,,,,HTTPError: HTTP Error 429: Too Many Requests
+2027-01-01T17:35:49+01:00,renfe,ok,142,data/renfe/2027/01/01/173549.csv,f7e0b290906f6d422891a93d54d1a1236423f7d06fae02d1d277be91855e2902,
+2027-01-01T17:35:50+01:00,retrasos_ld,ok,210,data/retrasos_ld/2027/01/01/173549.csv,9d8a2ce14a09e4e2ebe794fb02dbe9aa659aa7cce2fbee6ad5e5da1cf15e3e22,
+2027-01-01T17:35:51+01:00,avisos,ok,1,data/avisos/2027/01/01.csv,290abcf90ac62bd26e2e96bd81f8a6cb09ecc5514d82ade378f8a1a148beed42,
