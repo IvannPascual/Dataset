@@ -86,3 +86,5 @@ Gracias."
 Tren circular con salida a las 10:00h y con destino SEVILLA SANTA JUSTA efectuará su salida con unos minutos de demora. 
 Incidencia causada por el tren precedente."
 2027-01-01T10:10:55+01:00,INFO_536163,2027-01-01T10:09:00+01:00,,31T0001C1 31T0002C1 31T0003C1a 31T0004C1a 31T0005T1 31T0006T1 31T0007C1 31T0008C1,Ascensor vestíbulo de la estación de El Puerto de Santa María se encuentra fuera de servicio. Estación inaccesible para personas con movilidad reducida. Para más información contacten con el tlf. 856 170 290. Disculpen las molestias.
+2027-01-01T10:15:54+01:00,AVISO_536183,2027-01-01T10:12:00+01:00,,41T0001C1 41T0002C1,"Línea C1. Tren con salida prevista a las 09:10h de la estación de Alacant-Terminal con destino Murcia del Carmen, circula porCrevillete con un retraso aproximado de 15 minutos. Gestión de tráfico ferroviario."
+2027-01-01T10:15:54+01:00,AUTOBUS_4065V84029C2,2027-01-01T11:15:00+01:00,,,Se prestará servicio de autobús para este recorrido.
